@@ -2,6 +2,7 @@
 #RECETA DE BUDIN
 > ingredientes
 - harina 200g
+- manteca 125g
 - 3 huevos
 - 100ml de leche
 - azucar 200g
